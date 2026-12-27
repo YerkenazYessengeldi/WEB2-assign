@@ -1,0 +1,47 @@
+[
+  {
+    "id": "f3ba2f60-d553-471f-ac2b-aae8e605128a",
+    "title": "Dala",
+    "artist": "Aruzhan",
+    "genre": "folk",
+    "durationSec": 214,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "8788eed7-0b21-4a57-9ed1-cef045b48bc9",
+    "title": "Night Bus",
+    "artist": "The Lanterns",
+    "genre": "rock",
+    "durationSec": 187,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "b9c9071a-549d-4987-95bd-efa98af93676",
+    "title": "Samal",
+    "artist": "Aruzhan",
+    "genre": "pop",
+    "durationSec": 201,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "c1fef736-38c5-42a7-ac81-d2d85d463fdb",
+    "title": "Blue Signal",
+    "artist": "Miras K",
+    "genre": "electronic",
+    "durationSec": 245,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "2c254072-a865-4cab-8962-2d2fe55c463c",
+    "title": "First Snow",
+    "artist": "The Lanterns",
+    "genre": "indie",
+    "durationSec": 176,
+    "createdAt": "2026-12-01T10:00:00.000Z",
+    "updatedAt": "2026-12-01T10:00:00.000Z"
+  }
+]
