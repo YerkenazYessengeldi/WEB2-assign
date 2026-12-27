@@ -1,0 +1,170 @@
+{
+  "info": {
+    "name": "Assignment 2 - Songs API (Express)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000"
+    },
+    {
+      "key": "songId",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "Info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/"
+      }
+    },
+    {
+      "name": "List with filter",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/songs?artist=aruzhan"
+      }
+    },
+    {
+      "name": "Create",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/songs",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Dala\", \"artist\": \"Aruzhan\", \"genre\": \"folk\", \"durationSec\": 214}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.collectionVariables.set('songId', pm.response.json().data.id);"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Get one",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/songs/{{songId}}"
+      }
+    },
+    {
+      "name": "Replace",
+      "request": {
+        "method": "PUT",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/songs/{{songId}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"title\": \"Dala\", \"artist\": \"Aruzhan\", \"genre\": \"folk\", \"durationSec\": 214}"
+        }
+      }
+    },
+    {
+      "name": "Update",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/songs/{{songId}}",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"durationSec\":230}"
+        }
+      }
+    },
+    {
+      "name": "Delete",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{baseUrl}}/api/songs/{{songId}}"
+      }
+    },
+    {
+      "name": "Error: invalid JSON",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/songs",
+        "body": {
+          "mode": "raw",
+          "raw": "{bad"
+        }
+      }
+    },
+    {
+      "name": "Error: validation",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/songs",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"durationSec\":-1}"
+        }
+      }
+    },
+    {
+      "name": "Error: not found",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/songs/unknown"
+      }
+    },
+    {
+      "name": "Error: method not allowed",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": "{{baseUrl}}/api/songs"
+      }
+    },
+    {
+      "name": "Error: unknown path",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/unknown"
+      }
+    }
+  ]
+}
